@@ -1,0 +1,13 @@
+#maskedbanner {
+    width: 100%;
+    min-height: 170px;
+    background-image: linear-gradient(rgba(0, 20, 70, 0.75), rgba(0, 20, 70, 0.75)), url("/building_image.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat, no-repeat;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

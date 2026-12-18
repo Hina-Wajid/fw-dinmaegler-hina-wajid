@@ -1,0 +1,13 @@
+#banner {
+    width: 100%;
+    min-height: 300px;
+    background-image: linear-gradient(rgba(0, 20, 70, 0.75), rgba(0, 20, 70, 0.75)), url("/giant-building-with-sun-2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat, no-repeat;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

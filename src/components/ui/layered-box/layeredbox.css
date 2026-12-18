@@ -1,0 +1,57 @@
+#parent {
+    border: 1px solid red;
+    padding: 20px;
+    width: 50%;
+    margin: 100px;
+    position: relative;
+}
+
+#one {
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    display: inline-block;
+    position: relative;
+}
+
+#two {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    display: inline-block;
+    position: relative;
+    top: 50px;
+    left: -50px;
+}
+
+#three {
+    width: 100px;
+    height: 100px;
+    background-color: black;
+    display: inline-block;
+    position: relative;
+    top: 100px;
+    left: -100px;
+}
+
+#banner {
+    width: 100%;
+    min-height: 400px;
+    background-image: linear-gradient(rgba(0, 20, 70, 0.75), rgba(0, 20, 70, 0.75)), url("/giant-building-with-sun-2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat, no-repeat;
+
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#banner-content {
+
+    background-color: yellow;
+    text-align: center;
+    padding: 40px 20px;
+}

@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+.navy-text-color {
+    color: #263048;
+}
+
+.navy-background-color {
+    background-color: #162A41;
+}
+
+.navy-background-white-text {
+    background-color: #162A41;
+    color: white;
+}
+
+.center {
+    margin-inline: auto;
+
+}

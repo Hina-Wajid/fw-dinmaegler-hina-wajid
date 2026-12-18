@@ -1,0 +1,10 @@
+.aspectcard {
+    width: 100%;
+    aspect-ratio: 2.4/1;
+    object-fit: cover;
+}
+
+.article_card p,
+span {
+    padding-block: 1px;
+}

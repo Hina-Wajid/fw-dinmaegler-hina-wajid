@@ -1,0 +1,12 @@
+.aspect_card {
+    width: 100%;
+    aspect-ratio: 2.4/1;
+    object-fit: contain;
+}
+
+.agent_heading,
+.agent_p,
+.agent_span {
+    text-align: center;
+    padding-block: 1px;
+}
